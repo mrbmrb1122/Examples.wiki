@@ -12,7 +12,9 @@ public class Class1 {
 
 }
 
-public class Class2 {
+public class Class2 
+{
+
 	int age;
 	String name;
 	
